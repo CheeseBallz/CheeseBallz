@@ -8,25 +8,38 @@
 
 <br/>
 
-<!-- ============ BANNER / IMAGES (optional) ============
-Upload your image to the repo, then uncomment and edit:
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="hacker-cat.gif" alt="hacker cat" width="250" />
+    </td>
+    <td valign="top">
+      <h2>ABOUT ME</h2>
+      <ul>
+        <li>Web Developer &amp; Security Enthusiast</li>
+        <li>Building web applications, security tools, and automation scripts</li>
+        <li>Love to break systems and learn how to secure them</li>
+        <li>Feel free to contribute :0</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## TOOLS &amp; LANGUAGES
 
 <div align="center">
-  <img src="banner.png" alt="banner" width="100%" />
+  <img src="https://skillicons.dev/icons?i=js,ts,rust,bash,react,angular,nextjs,nodejs,django,mongodb,mysql,postgres,linux,docker,git,kafka,rabbitmq,electron,qt,unity,arduino&theme=dark&perline=21" alt="tools and languages" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" height="35" alt="gtk" />
 </div>
--->
 
-## 📊 GitHub Stats
+---
+
+## GITHUB STATS
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=CheeseBallz&theme=dracula&hide_border=true" alt="streak stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/CheeseBallz/CheeseBallz/stats-output/stats.svg" height="150" alt="stats graph" />
-  <img src="https://raw.githubusercontent.com/CheeseBallz/CheeseBallz/languages-output/languages.svg" height="150" alt="languages graph" />
 </div>
 
 <br/>
@@ -38,91 +51,3 @@ Upload your image to the repo, then uncomment and edit:
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/CheeseBallz/CheeseBallz/pacman-output/pacman-contribution-graph.svg">
 </picture>
 </div>
-
-## 🛠️ Languages and Tools
-
-**Languages**
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" height="40" alt="rust" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" height="40" alt="bash" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" height="40" alt="html5" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" height="40" alt="css3" />
-</p>
-
-**Frontend and Testing**
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />
-  <img width="12" />
-  <img src="https://angular.io/assets/images/logos/angular/angular.svg" height="40" alt="angular" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" height="40" alt="vuejs" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" height="40" alt="nextjs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest" />
-</p>
-
-**Backend and Databases**
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" height="40" alt="nodejs" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" height="40" alt="express" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" height="40" alt="django" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" height="40" alt="codeigniter" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" height="40" alt="graphql" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" height="40" alt="mongodb" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" height="40" alt="mysql" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="postgresql" />
-</p>
-
-**DevOps and Infrastructure**
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" height="40" alt="linux" />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" height="40" alt="docker" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" height="40" alt="circleci" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" height="40" alt="kafka" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" height="40" alt="rabbitmq" />
-</p>
-
-**Desktop, Mobile and Hardware**
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" height="40" alt="electron" />
-  <img width="12" />
-  <img src="https://reactnative.dev/img/header_logo.svg" height="40" alt="reactnative" />
-  <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" height="40" alt="qt" />
-  <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" height="40" alt="gtk" />
-  <img width="12" />
-  <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" height="40" alt="unity" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" height="40" alt="arduino" />
-</p>
