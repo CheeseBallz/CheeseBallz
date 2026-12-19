@@ -8,30 +8,25 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="hacker-cat.gif" alt="hacker cat" width="250" />
-    </td>
-    <td valign="top">
-      <h2>ABOUT ME</h2>
-      <ul>
-        <li>Web Developer &amp; Security Enthusiast</li>
-        <li>Building web applications, security tools, and automation scripts</li>
-        <li>Love to break systems and learn how to secure them</li>
-        <li>Feel free to contribute :0</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img align="right" src="https://media.tenor.com/S0UZA8gkgkgAAAAM/laptop-hacking.gif" alt="hacker cat" width="250" />
+
+### ABOUT ME
+
+- Web Developer & Security Enthusiast
+- Building web applications, security tools, and automation scripts
+- Love to break systems and learn how to secure them
+- Feel free to contribute :0
+
+<br clear="right" />
 
 ---
 
 ## TOOLS &amp; LANGUAGES
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,rust,bash,react,angular,nextjs,nodejs,django,mongodb,mysql,postgres,linux,docker,git,kafka,rabbitmq,electron,qt,unity,arduino&theme=dark&perline=21" alt="tools and languages" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" height="35" alt="gtk" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,rust,react,nextjs,django,postgres,linux,docker,git,rabbitmq,arduino&theme=dark&perline=13" width="720" alt="tools and languages" />
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/claudecode-color.png" height="44" alt="claude code" />
+  <img src="https://camo.githubusercontent.com/424ea1bdf6423a407e3876f10b05640cff0bfde840cf2f10f59eb7f489c4cf0b/68747470733a2f2f7974332e676f6f676c6575736572636f6e74656e742e636f6d2f30347742705f5666694739434e766f377157544b5465686d6338372d3062725f4f74453531343334593046595065656736376258466d657166395a5048616b4768416156524f34773d733930302d632d6b2d63307830306666666666662d6e6f2d726a" height="44" alt="custom logo" />
 </div>
 
 ---
